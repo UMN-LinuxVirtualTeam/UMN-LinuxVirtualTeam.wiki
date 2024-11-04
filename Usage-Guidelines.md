@@ -1,0 +1,1 @@
+These are the guidelines for the documents contained in the wiki
