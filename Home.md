@@ -3,6 +3,8 @@
 ## Usage Guidelines
 \[ add usage guidelines here or link to a page \]
 
+[usage guidlines page](https://github.com/UMN-LinuxVirtualTeam/UMN-LinuxVirtualTeam/wiki/Usage-Guidelines)
+
 
 ## RHEL Admin support
 
