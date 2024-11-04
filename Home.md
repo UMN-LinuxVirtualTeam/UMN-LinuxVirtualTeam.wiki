@@ -1,5 +1,8 @@
 # Welcome to the UMN-LinuxVirtualTeam wiki!
 
+## Usage Guidelines
+\[ add usage guidelines here or link to a page \]
+
 
 ## RHEL Admin support
 
