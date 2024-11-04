@@ -7,3 +7,5 @@
 * user configuration & access
 * storage
 * networking practices
+
+[system configuration](https://github.com/jaime-umn/UMN-LinuxVirtualTeam/wiki/RHEL-system-configuration)
